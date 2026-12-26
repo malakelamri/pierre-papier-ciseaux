@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pierre Papier Ciseaux</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main>
+        <h1>Pierre Papier Ciseaux</h1>
+
+        <!-- Les mots entre accolades sont remplacés par Java -->
+        <section class="partie">
+            <div class="joueur">
+                <h2>Vous</h2>
+                <p class="image">{{imageJoueur}}</p>
+                <p class="score">{{scoreJoueur}}</p>
+            </div>
+            <div class="joueur">
+                <h2>Ordinateur</h2>
+                <p class="image">{{imageOrdinateur}}</p>
+                <p class="score">{{scoreOrdinateur}}</p>
+            </div>
+        </section>
+
+        <p class="message">{{message}}</p>
+
+        <form class="choix" action="/jouer" method="post">
+            <button name="choix" value="pierre">✊ Pierre</button>
+            <button name="choix" value="papier">✋ Papier</button>
+            <button name="choix" value="ciseaux">✌️ Ciseaux</button>
+        </form>
+
+        <form action="/recommencer" method="post">
+            <button class="recommencer">Recommencer</button>
+        </form>
+    </main>
+</body>
+</html>
